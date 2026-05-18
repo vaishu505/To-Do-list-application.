@@ -1,0 +1,104 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#1d2671,#c33764);
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+.todo-app{
+  width:100%;
+  max-width:450px;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.todo-app h1{
+  text-align:center;
+  margin-bottom:20px;
+  color:#333;
+}
+
+.input-section{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.input-section input{
+  flex:1;
+  padding:12px;
+  border:2px solid #ddd;
+  border-radius:10px;
+  outline:none;
+  font-size:1rem;
+}
+
+.input-section button{
+  padding:12px 18px;
+  border:none;
+  border-radius:10px;
+  background:#6c63ff;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.input-section button:hover{
+  background:#574bdb;
+}
+
+ul{
+  list-style:none;
+}
+
+li{
+  background:#f4f4f4;
+  padding:14px;
+  margin-bottom:12px;
+  border-radius:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+li:hover{
+  transform:translateY(-2px);
+}
+
+.completed{
+  text-decoration:line-through;
+  opacity:0.6;
+}
+
+.delete-btn{
+  background:#ff4d4d;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.delete-btn:hover{
+  background:#e60000;
+}
